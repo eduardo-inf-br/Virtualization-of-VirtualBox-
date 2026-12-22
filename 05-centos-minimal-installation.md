@@ -381,36 +381,85 @@ Se a instalação não inicializar após atualização, abra o menu GRUB e tente
 
 ## 10. Checklist de conclusão
 
-- [ ] ISO AlmaLinux 9 x86_64 Minimal baixada de fonte oficial e SHA-256 conferido contra CHECKSUM oficial.
-- [ ] VM `LAMP-SRV01` criada no VirtualBox para Linux 64-bit, com 2 vCPU, 4 GiB RAM e VDI dinâmico de 40 GiB em SATA.
-- [ ] ISO removida após instalação e boot feito pelo disco virtual.
-- [ ] AlmaLinux Minimal instalado sem interface gráfica; particionamento do disco virtual confirmado.
-- [ ] Hostname `LAMP-SRV01` e usuário `adminlab` com privilégios sudo validados.
-- [ ] Adaptador inicial NAT/DHCP funcional; escolha Bridge feita somente se necessária e autorizada.
-- [ ] OpenSSH, NetworkManager, firewalld e chronyd ativos e habilitados no boot.
-- [ ] Root SSH desabilitado, firewall só liberando SSH neste estágio e acesso administrativo testado.
-- [ ] Fuso `America/Sao_Paulo`, sincronização chrony e DNS validados.
-- [ ] Atualização DNF executada e ferramentas básicas instaladas.
-- [ ] Serviços, sockets, journal e integridade DNF inspecionados; erros relevantes resolvidos.
-- [ ] Snapshot/backup tratado como recuperação de laboratório, sem confundir snapshot com backup externo.
-- [ ] CentOS Linux 7.9, se necessário para histórico, permanece em VM separada, isolada e sem serviços expostos.
+- [x] ISO AlmaLinux 9 x86_64 Minimal baixada de fonte oficial e SHA-256 conferido contra CHECKSUM oficial.
+- [x] VM `LAMP-SRV01` criada no VirtualBox para Linux 64-bit, com 2 vCPU, 4 GiB RAM e VDI dinâmico de 40 GiB em SATA.
+- [x] ISO removida após instalação e boot feito pelo disco virtual.
+- [x] AlmaLinux Minimal instalado sem interface gráfica; particionamento do disco virtual confirmado.
+- [x] Hostname `LAMP-SRV01` e usuário `adminlab` com privilégios sudo validados.
+- [x] Adaptador inicial NAT/DHCP funcional; escolha Bridge feita somente se necessária e autorizada.
+- [x] OpenSSH, NetworkManager, firewalld e chronyd ativos e habilitados no boot.
+- [x] Root SSH desabilitado, firewall só liberando SSH neste estágio e acesso administrativo testado.
+- [x] Fuso `America/Sao_Paulo`, sincronização chrony e DNS validados.
+- [x] Atualização DNF executada e ferramentas básicas instaladas.
+- [x] Serviços, sockets, journal e integridade DNF inspecionados; erros relevantes resolvidos.
+- [x] Snapshot/backup tratado como recuperação de laboratório, sem confundir snapshot com backup externo.
+- [x] CentOS Linux 7.9, se necessário para histórico, permanece em VM separada, isolada e sem serviços expostos.
 
 ## 11. Referências
 
-[1]: https://blog.centos.org/2023/04/end-dates-are-coming-for-centos-stream-8-and-centos-linux-7/ "CentOS Project: datas de fim de vida do CentOS Linux 7"
+- https://blog.centos.org/2023/04/end-dates-are-coming-for-centos-stream-8-and-centos-linux-7/ "CentOS Project: datas de fim de vida do CentOS Linux 7"
 
-[2]: https://wiki.almalinux.org/release-notes/ "AlmaLinux Wiki: release notes e ciclo de suporte"
+- https://wiki.almalinux.org/release-notes/ "AlmaLinux Wiki: release notes e ciclo de suporte"
 
-[3]: https://wiki.almalinux.org/documentation/installation-guide.html "AlmaLinux Wiki: guia oficial de instalação e verificação de ISO"
+- https://wiki.almalinux.org/documentation/installation-guide.html "AlmaLinux Wiki: guia oficial de instalação e verificação de ISO"
 
-[4]: https://www.virtualbox.org/manual/ch06.html "Oracle VirtualBox 7.2 User Guide: Virtual Networking"
+- https://www.virtualbox.org/manual/ch06.html "Oracle VirtualBox 7.2 User Guide: Virtual Networking"
 
-[5]: https://www.virtualbox.org/wiki/Downloads "Oracle VirtualBox: downloads oficiais"
+- https://www.virtualbox.org/wiki/Downloads "Oracle VirtualBox: downloads oficiais"
 
-[6]: https://www.virtualbox.org/manual/topics/create-vm.html "Oracle VirtualBox 7.2 User Guide: criação de máquina virtual"
+- https://www.virtualbox.org/manual/topics/create-vm.html "Oracle VirtualBox 7.2 User Guide: criação de máquina virtual"
 
-[7]: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_firewalls_and_packet_filters/using-and-configuring-firewalld_firewall-packet-filters "Red Hat Enterprise Linux 9: firewalld"
+- https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_firewalls_and_packet_filters/using-and-configuring-firewalld_firewall-packet-filters "Red Hat Enterprise Linux 9: firewalld"
 
-[8]: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/configuring-time-synchronization_configuring-basic-system-settings "Red Hat Enterprise Linux 9: configuração de sincronização de horário com chrony"
+- https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/configuring-time-synchronization_configuring-basic-system-settings "Red Hat Enterprise Linux 9: configuração de sincronização de horário com chrony"
 
-[9]: https://vault.centos.org/7.9.2009/isos/x86_64/ "CentOS Vault: diretório histórico das ISOs 7.9.2009"
+- https://vault.centos.org/7.9.2009/isos/x86_64/ "CentOS Vault: diretório histórico das ISOs 7.9.2009"
+
+------------------------------------------------------------------------
+
+**`Informática para Internet`**
+
+O suporte fornecido por corporações permite-nos o desenvolvimento e implementação de programas, projetos e recursos para Eduardo.Inf.Br. Através dessas parcerias é possível que empreendedores e proprietários de pequenas empresas, recebam ampla variedade de conteúdos e ferramentas por meio de sistemas e suporte. "[Eduardo.Inf.Br](https://informatizar.netlify.app/)".
+
+---
+
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
