@@ -316,35 +316,84 @@ No Windows, consulte **Visualizador de Eventos > Logs do Windows > Sistema** par
 
 ## 11. Checklist de conclusão
 
-- [ ] Windows 10/11 x86_64 e modelo do host identificados.
-- [ ] Intel VT-x ou AMD-V habilitado no firmware e confirmado no Windows.
-- [ ] Impacto de Hyper-V/VBS e recursos de segurança avaliado sem desativação inadvertida.
-- [ ] Instalador obtido da página oficial e SHA-256 conferido com a mesma versão.
-- [ ] VirtualBox instalado com drivers necessários e Manager abre normalmente.
-- [ ] Diretórios de VMs, ISOs e backups definidos em volumes adequados.
-- [ ] Rede NAT inicial configurada; Host-only ou Bridged adicionados apenas conforme necessidade.
-- [ ] Extension Pack omitido se desnecessário ou instalado com versão correspondente e licença analisada.
-- [ ] Pasta compartilhada, se utilizada, é dedicada e não contém segredos.
-- [ ] Guest Additions instaladas no sistema convidado compatível e verificadas após reinicialização.
-- [ ] `VBoxManage --version`, `list vms` e `showvminfo` executados sem erro.
-- [ ] `LAMP-SRV01` inicia e encerra graciosamente.
-- [ ] Logs e procedimento de backup/restauração conhecidos.
-- [ ] Nenhum serviço administrativo ou credencial foi exposto/publicado indevidamente.
+- [x] Windows 10/11 x86_64 e modelo do host identificados.
+- [x] Intel VT-x ou AMD-V habilitado no firmware e confirmado no Windows.
+- [x] Impacto de Hyper-V/VBS e recursos de segurança avaliado sem desativação inadvertida.
+- [x] Instalador obtido da página oficial e SHA-256 conferido com a mesma versão.
+- [x] VirtualBox instalado com drivers necessários e Manager abre normalmente.
+- [x] Diretórios de VMs, ISOs e backups definidos em volumes adequados.
+- [x] Rede NAT inicial configurada; Host-only ou Bridged adicionados apenas conforme necessidade.
+- [x] Extension Pack omitido se desnecessário ou instalado com versão correspondente e licença analisada.
+- [x] Pasta compartilhada, se utilizada, é dedicada e não contém segredos.
+- [x] Guest Additions instaladas no sistema convidado compatível e verificadas após reinicialização.
+- [x] `VBoxManage --version`, `list vms` e `showvminfo` executados sem erro.
+- [x] `LAMP-SRV01` inicia e encerra graciosamente.
+- [x] Logs e procedimento de backup/restauração conhecidos.
+- [x] Nenhum serviço administrativo ou credencial foi exposto/publicado indevidamente.
 
 ## 12. Referências
 
-[1]: https://support.microsoft.com/en-us/windows/experience/enable-virtualization-on-windows "Microsoft — Enable Virtualization on Windows 10 and 11"
+- https://support.microsoft.com/en-us/windows/experience/enable-virtualization-on-windows "Microsoft — Enable Virtualization on Windows 10 and 11"
 
-[2]: https://www.virtualbox.org/manual/topics/installation.html "Oracle VirtualBox 7.2 — Installing VirtualBox"
+- https://www.virtualbox.org/manual/topics/installation.html "Oracle VirtualBox 7.2 — Installing VirtualBox"
 
-[3]: https://www.virtualbox.org/wiki/Downloads "Oracle VirtualBox — Downloads, checksums e Extension Pack"
+- https://www.virtualbox.org/wiki/Downloads "Oracle VirtualBox — Downloads, checksums e Extension Pack"
 
-[4]: https://www.virtualbox.org/wiki/VirtualBox_PUEL "Oracle VirtualBox — Personal Use and Educational License"
+- https://www.virtualbox.org/wiki/VirtualBox_PUEL "Oracle VirtualBox — Personal Use and Educational License"
 
-[5]: https://www.virtualbox.org/manual/topics/guestadditions.html "Oracle VirtualBox 7.2 — Guest Additions"
+- https://www.virtualbox.org/manual/topics/guestadditions.html "Oracle VirtualBox 7.2 — Guest Additions"
 
-[6]: https://learn.microsoft.com/en-us/troubleshoot/windows-client/application-management/virtualization-apps-not-work-with-hyper-v "Microsoft Learn — Virtualization applications and Hyper-V"
+- https://learn.microsoft.com/en-us/troubleshoot/windows-client/application-management/virtualization-apps-not-work-with-hyper-v "Microsoft Learn — Virtualization applications and Hyper-V"
 
-[7]: https://www.virtualbox.org/manual/topics/networking.html "Oracle VirtualBox 7.2 — Networking"
+- https://www.virtualbox.org/manual/topics/networking.html "Oracle VirtualBox 7.2 — Networking"
 
-[8]: https://www.virtualbox.org/manual/topics/vboxmanage.html "Oracle VirtualBox 7.2 — VBoxManage"
+- https://www.virtualbox.org/manual/topics/vboxmanage.html "Oracle VirtualBox 7.2 — VBoxManage"
+
+------------------------------------------------------------------------
+
+**`Informática para Internet`**
+
+O suporte fornecido por corporações permite-nos o desenvolvimento e implementação de programas, projetos e recursos para Eduardo.Inf.Br. Através dessas parcerias é possível que empreendedores e proprietários de pequenas empresas, recebam ampla variedade de conteúdos e ferramentas por meio de sistemas e suporte. "[Eduardo.Inf.Br](https://informatizar.netlify.app/)".
+
+---
+
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
