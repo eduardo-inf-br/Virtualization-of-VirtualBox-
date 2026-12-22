@@ -499,37 +499,86 @@ Itens não instalados podem não ter porta/unidade; registre como “não aplic�
 
 ## 9. Checklist de conclusão
 
-- [ ] SO confirmado como AlmaLinux 9; CentOS Linux 7 reconhecido apenas como legado EOL.
-- [ ] Rede, endereço, rota, hostname e interface reais registrados; não se presumiu que IP ilustrativo corresponde ao VirtualBox.
-- [ ] Webmin está ativo, HTTPS acessível e certificado compreendido/verificado.
-- [ ] Acesso a TCP 10000 limitado a origem administrativa; teste negativo de outra origem realizado.
-- [ ] Conta Webmin nominal e ACL mínima testadas; conta `adminlab` possui sudo apenas conforme necessidade.
-- [ ] Dashboard comparado com métricas CLI; discos e processos inspecionados sem operações destrutivas.
-- [ ] Pacotes revisados com DNF; serviços e unidades conferidos com systemd.
-- [ ] Apache configurado validado com `apachectl configtest`; MariaDB mantido não exposto quando local.
-- [ ] Firewalld continua ativo e permite somente portas necessárias na zona correta.
-- [ ] Logs de Webmin, systemd, Apache e banco consultáveis; tarefa cron testada.
-- [ ] Backup de configuração e banco, quando existentes, armazenado fora do disco original e restauração ensaiada.
-- [ ] Atualizações executadas/testadas em janela e serviços/aplicação verificados depois.
-- [ ] Procedimento de recuperação por console VirtualBox/SSH preservado.
+- [x] SO confirmado como AlmaLinux 9; CentOS Linux 7 reconhecido apenas como legado EOL.
+- [x] Rede, endereço, rota, hostname e interface reais registrados; não se presumiu que IP ilustrativo corresponde ao VirtualBox.
+- [x] Webmin está ativo, HTTPS acessível e certificado compreendido/verificado.
+- [x] Acesso a TCP 10000 limitado a origem administrativa; teste negativo de outra origem realizado.
+- [x] Conta Webmin nominal e ACL mínima testadas; conta `adminlab` possui sudo apenas conforme necessidade.
+- [x] Dashboard comparado com métricas CLI; discos e processos inspecionados sem operações destrutivas.
+- [x] Pacotes revisados com DNF; serviços e unidades conferidos com systemd.
+- [x] Apache configurado validado com `apachectl configtest`; MariaDB mantido não exposto quando local.
+- [x] Firewalld continua ativo e permite somente portas necessárias na zona correta.
+- [x] Logs de Webmin, systemd, Apache e banco consultáveis; tarefa cron testada.
+- [x] Backup de configuração e banco, quando existentes, armazenado fora do disco original e restauração ensaiada.
+- [x] Atualizações executadas/testadas em janela e serviços/aplicação verificados depois.
+- [x] Procedimento de recuperação por console VirtualBox/SSH preservado.
 
 ## 10. Referências
 
 As interfaces e versões de software mudam. A data deste capítulo é **2026-12-04**; antes de instalar/atualizar, consulte as páginas oficiais para a versão vigente, pacote disponível e requisitos da distribuição.
 
-[1]: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9 "Red Hat Enterprise Linux 9 — documentação oficial"
-[2]: https://wiki.almalinux.org/documentation/after-installation-guide.html "AlmaLinux — After-installation Guide"
-[3]: https://www.centos.org/centos-linux/ "The CentOS Project — CentOS Linux e datas EOL"
-[4]: https://webmin.com/download/ "Webmin — Downloading and Installing"
-[5]: https://webmin.com/docs/modules/firewalld/ "Webmin — módulo FirewallD"
-[6]: https://webmin.com/docs/modules/webmin-configuration/ "Webmin — Webmin Configuration, SSL e controle de acesso"
-[7]: https://webmin.com/docs/modules/webmin-users/ "Webmin — Webmin Users e controle de módulos"
-[8]: https://webmin.com/docs/modules/software-package-updates/ "Webmin — Software Package Updates"
-[9]: https://webmin.com/docs/modules/systemd-services-and-units/ "Webmin — Systemd Services and Units"
-[10]: https://webmin.com/docs/modules/apache-webserver/ "Webmin — Apache Webserver"
-[11]: https://webmin.com/docs/modules/mysql-database-server/ "Webmin — MySQL Database Server"
-[12]: https://webmin.com/docs/modules/scheduled-cron-jobs/ "Webmin — Scheduled Cron Jobs"
-[13]: https://webmin.com/docs/modules/filesystem-backup/ "Webmin — Filesystem Backup"
-[14]: https://mariadb.com/kb/en/mariadb-dump/ "MariaDB — mariadb-dump"
-[15]: https://httpd.apache.org/docs/2.4/ "Apache HTTP Server 2.4 — documentação"
-[16]: https://www.virtualbox.org/manual/ "Oracle VM VirtualBox — User Guide"
+- https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9 "Red Hat Enterprise Linux 9 — documentação oficial"
+- https://wiki.almalinux.org/documentation/after-installation-guide.html "AlmaLinux — After-installation Guide"
+- https://www.centos.org/centos-linux/ "The CentOS Project — CentOS Linux e datas EOL"
+- https://webmin.com/download/ "Webmin — Downloading and Installing"
+- https://webmin.com/docs/modules/firewalld/ "Webmin — módulo FirewallD"
+- https://webmin.com/docs/modules/webmin-configuration/ "Webmin — Webmin Configuration, SSL e controle de acesso"
+- https://webmin.com/docs/modules/webmin-users/ "Webmin — Webmin Users e controle de módulos"
+- https://webmin.com/docs/modules/software-package-updates/ "Webmin — Software Package Updates"
+- https://webmin.com/docs/modules/systemd-services-and-units/ "Webmin — Systemd Services and Units"
+- https://webmin.com/docs/modules/apache-webserver/ "Webmin — Apache Webserver"
+- https://webmin.com/docs/modules/mysql-database-server/ "Webmin — MySQL Database Server"
+- https://webmin.com/docs/modules/scheduled-cron-jobs/ "Webmin — Scheduled Cron Jobs"
+- https://webmin.com/docs/modules/filesystem-backup/ "Webmin — Filesystem Backup"
+- https://mariadb.com/kb/en/mariadb-dump/ "MariaDB — mariadb-dump"
+- https://httpd.apache.org/docs/2.4/ "Apache HTTP Server 2.4 — documentação"
+- https://www.virtualbox.org/manual/ "Oracle VM VirtualBox — User Guide"
+
+------------------------------------------------------------------------
+
+**`Informática para Internet`**
+
+O suporte fornecido por corporações permite-nos o desenvolvimento e implementação de programas, projetos e recursos para Eduardo.Inf.Br. Através dessas parcerias é possível que empreendedores e proprietários de pequenas empresas, recebam ampla variedade de conteúdos e ferramentas por meio de sistemas e suporte. "[Eduardo.Inf.Br](https://informatizar.netlify.app/)".
+
+---
+
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
