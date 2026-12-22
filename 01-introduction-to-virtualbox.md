@@ -316,14 +316,14 @@ Exportação OVF/OVA é conveniente para transporte, mas pode não ser o método
 
 As versões e requisitos de produtos evoluem. As fontes abaixo foram consultadas em 2026-12-04; antes de baixar ou alterar uma implantação, confira as páginas oficiais vigentes e as notas específicas da versão instalada.
 
-[1]: https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/working-with-vms.html "Oracle VirtualBox 7.2 User Guide — Working with Virtual Machines"
-[2]: https://www.virtualbox.org/wiki/Downloads "Oracle VirtualBox — Downloads"
-[3]: https://www.centos.org/centos-linux/ "The CentOS Project — CentOS Linux e datas de fim de vida"
-[4]: https://almalinux.org/ "AlmaLinux OS — projeto, compatibilidade e downloads"
-[5]: https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/vboxmanage.html "Oracle VirtualBox 7.2 User Guide — VBoxManage"
-[6]: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/hyper-v-technology-overview "Microsoft Learn — Hyper-V virtualization in Windows Server and Windows"
-[7]: https://knowledge.broadcom.com/external/article/368667/download-and-license-vmware-desktop-hype.html "Broadcom — Download and license VMware Desktop Hypervisor"
-[8]: https://libvirt.org/drvqemu.html "libvirt — QEMU/KVM hypervisor driver"
+- https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/working-with-vms.html "Oracle VirtualBox 7.2 User Guide — Working with Virtual Machines"
+- https://www.virtualbox.org/wiki/Downloads "Oracle VirtualBox — Downloads"
+- https://www.centos.org/centos-linux/ "The CentOS Project — CentOS Linux e datas de fim de vida"
+- https://almalinux.org/ "AlmaLinux OS — projeto, compatibilidade e downloads"
+- https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/vboxmanage.html "Oracle VirtualBox 7.2 User Guide — VBoxManage"
+- https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/hyper-v-technology-overview "Microsoft Learn — Hyper-V virtualization in Windows Server and Windows"
+- https://knowledge.broadcom.com/external/article/368667/download-and-license-vmware-desktop-hype.html "Broadcom — Download and license VMware Desktop Hypervisor"
+- https://libvirt.org/drvqemu.html "libvirt — QEMU/KVM hypervisor driver"
 
 ------------------------------------------------------------------------
 
