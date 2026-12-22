@@ -325,29 +325,78 @@ Um backup da VM preserva dados e configurações, mas não transfere automaticam
 
 ## 15. Checklist de conclusão
 
-- [ ] Identifiquei software livre como liberdade de uso, estudo, modificação e compartilhamento, não como sinônimo de preço zero.
-- [ ] Sei distinguir GPLv3, LGPL, MIT e Apache 2.0 em nível introdutório e reconheço que cada texto tem obrigações próprias.
-- [ ] Registrei a versão real do VirtualBox no host Windows 10/11 x86_64.
-- [ ] Verifiquei separadamente se existe Extension Pack instalado.
-- [ ] Consultei a licença específica aplicável ao Extension Pack antes de qualquer uso relevante.
-- [ ] Identifiquei `LAMP-SRV01` como VM AlmaLinux 9 x86_64 na linha principal.
-- [ ] Reconheço CentOS Linux 7 como EOL desde 30-06-2024 e apenas histórico.
-- [ ] Sei que o licenciamento do VirtualBox não substitui a verificação das licenças do sistema convidado e das aplicações.
-- [ ] Não compartilhei binários do Extension Pack sem direito expresso de distribuição.
-- [ ] Arquivei evidências sem credenciais ou segredos reais.
-- [ ] Encaminhei uso comercial, redistribuição ou dúvida jurídica à área responsável.
+- [x] Identifiquei software livre como liberdade de uso, estudo, modificação e compartilhamento, não como sinônimo de preço zero.
+- [x] Sei distinguir GPLv3, LGPL, MIT e Apache 2.0 em nível introdutório e reconheço que cada texto tem obrigações próprias.
+- [x] Registrei a versão real do VirtualBox no host Windows 10/11 x86_64.
+- [x] Verifiquei separadamente se existe Extension Pack instalado.
+- [x] Consultei a licença específica aplicável ao Extension Pack antes de qualquer uso relevante.
+- [x] Identifiquei `LAMP-SRV01` como VM AlmaLinux 9 x86_64 na linha principal.
+- [x] Reconheço CentOS Linux 7 como EOL desde 30-06-2024 e apenas histórico.
+- [x] Sei que o licenciamento do VirtualBox não substitui a verificação das licenças do sistema convidado e das aplicações.
+- [x] Não compartilhei binários do Extension Pack sem direito expresso de distribuição.
+- [x] Arquivei evidências sem credenciais ou segredos reais.
+- [x] Encaminhei uso comercial, redistribuição ou dúvida jurídica à área responsável.
 
 ## 16. Referências
 
 As URLs abaixo são fontes primárias para conceitos, licenças ou ciclo de vida. A documentação e os termos podem ser atualizados; como esta edição foi elaborada em 2026-12-04, confirme a versão e a página oficial antes de tomar decisões de implantação.
 
-[1]: https://www.gnu.org/philosophy/free-sw.html "GNU — O que é software livre e as quatro liberdades"
-[2]: https://opensource.org/osd "Open Source Initiative — The Open Source Definition"
-[3]: https://www.gnu.org/licenses/licenses.html "GNU — Lista e explicação das licenças GNU GPL e LGPL"
-[4]: https://opensource.org/license/mit "Open Source Initiative — The MIT License"
-[5]: https://www.apache.org/licenses/LICENSE-2.0 "Apache Software Foundation — Apache License, Version 2.0"
-[6]: https://www.gnu.org/gnu/linux-and-gnu.html "GNU — Linux and the GNU System"
-[7]: https://www.virtualbox.org/wiki/Licensing_FAQ "Oracle VirtualBox — Licensing FAQ"
-[8]: https://almalinux.org/ "AlmaLinux OS — Projeto, comunidade e compatibilidade com RHEL"
-[9]: https://www.centos.org/centos-linux/ "CentOS Project — CentOS Linux e data de fim de vida do CentOS Linux 7"
-[10]: https://www.planalto.gov.br/ccivil_03/leis/l9609.htm "Presidência da República — Lei nº 9.609, de 19 de fevereiro de 1998"
+- https://www.gnu.org/philosophy/free-sw.html "GNU — O que é software livre e as quatro liberdades"
+- https://opensource.org/osd "Open Source Initiative — The Open Source Definition"
+- https://www.gnu.org/licenses/licenses.html "GNU — Lista e explicação das licenças GNU GPL e LGPL"
+- https://opensource.org/license/mit "Open Source Initiative — The MIT License"
+- https://www.apache.org/licenses/LICENSE-2.0 "Apache Software Foundation — Apache License, Version 2.0"
+- https://www.gnu.org/gnu/linux-and-gnu.html "GNU — Linux and the GNU System"
+- https://www.virtualbox.org/wiki/Licensing_FAQ "Oracle VirtualBox — Licensing FAQ"
+- https://almalinux.org/ "AlmaLinux OS — Projeto, comunidade e compatibilidade com RHEL"
+- https://www.centos.org/centos-linux/ "CentOS Project — CentOS Linux e data de fim de vida do CentOS Linux 7"
+- https://www.planalto.gov.br/ccivil_03/leis/l9609.htm "Presidência da República — Lei nº 9.609, de 19 de fevereiro de 1998"
+
+------------------------------------------------------------------------
+
+**`Informática para Internet`**
+
+O suporte fornecido por corporações permite-nos o desenvolvimento e implementação de programas, projetos e recursos para Eduardo.Inf.Br. Através dessas parcerias é possível que empreendedores e proprietários de pequenas empresas, recebam ampla variedade de conteúdos e ferramentas por meio de sistemas e suporte. "[Eduardo.Inf.Br](https://informatizar.netlify.app/)".
+
+---
+
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
