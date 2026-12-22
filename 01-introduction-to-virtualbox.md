@@ -300,17 +300,17 @@ Exportação OVF/OVA é conveniente para transporte, mas pode não ser o método
 
 ## 12. Checklist de conclusão
 
-- [ ] Entendo a diferença entre host, guest, VM e hipervisor.
-- [ ] Sei explicar hipervisor tipo 1 e tipo 2 e identificar VirtualBox como solução desktop hospedada neste cenário.
-- [ ] Confirmei arquitetura x86_64 e disponibilidade de Intel VT-x ou AMD-V no host.
-- [ ] Planejei CPU, memória e espaço de disco com margem para o Windows.
-- [ ] Defini o propósito e o modo de rede adequado, sem copiar endereços ilustrativos sem validar a sub-rede.
-- [ ] Registrei `LAMP-SRV01`, usuário futuro `adminlab` e domínio placeholder `wp.exemplo.test` como convenções, não credenciais reais.
-- [ ] Sei distinguir VDI, VMDK e VHD, snapshot e backup, clone completo e vinculado, OVF e OVA.
-- [ ] Sei onde localizar a configuração, discos e logs efetivos da VM antes de manutenção.
-- [ ] Sei que snapshots não substituem cópias independentes e restaurações testadas.
-- [ ] Adotei AlmaLinux 9 como linha principal e reconheço CentOS Linux 7 como EOL/histórico.
-- [ ] Não exporei serviços administrativos nem utilizarei segredos reais em exemplos, snapshots ou appliances compartilhados.
+- [x] Entendo a diferença entre host, guest, VM e hipervisor.
+- [x] Sei explicar hipervisor tipo 1 e tipo 2 e identificar VirtualBox como solução desktop hospedada neste cenário.
+- [x] Confirmei arquitetura x86_64 e disponibilidade de Intel VT-x ou AMD-V no host.
+- [x] Planejei CPU, memória e espaço de disco com margem para o Windows.
+- [x] Defini o propósito e o modo de rede adequado, sem copiar endereços ilustrativos sem validar a sub-rede.
+- [x] Registrei `LAMP-SRV01`, usuário futuro `adminlab` e domínio placeholder `wp.exemplo.test` como convenções, não credenciais reais.
+- [x] Sei distinguir VDI, VMDK e VHD, snapshot e backup, clone completo e vinculado, OVF e OVA.
+- [x] Sei onde localizar a configuração, discos e logs efetivos da VM antes de manutenção.
+- [x] Sei que snapshots não substituem cópias independentes e restaurações testadas.
+- [x] Adotei AlmaLinux 9 como linha principal e reconheço CentOS Linux 7 como EOL/histórico.
+- [x] Não exporei serviços administrativos nem utilizarei segredos reais em exemplos, snapshots ou appliances compartilhados.
 
 ## 13. Referências
 
@@ -324,3 +324,52 @@ As versões e requisitos de produtos evoluem. As fontes abaixo foram consultadas
 [6]: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/hyper-v-technology-overview "Microsoft Learn — Hyper-V virtualization in Windows Server and Windows"
 [7]: https://knowledge.broadcom.com/external/article/368667/download-and-license-vmware-desktop-hype.html "Broadcom — Download and license VMware Desktop Hypervisor"
 [8]: https://libvirt.org/drvqemu.html "libvirt — QEMU/KVM hypervisor driver"
+
+------------------------------------------------------------------------
+
+**`Informática para Internet`**
+
+O suporte fornecido por corporações permite-nos o desenvolvimento e implementação de programas, projetos e recursos para Eduardo.Inf.Br. Através dessas parcerias é possível que empreendedores e proprietários de pequenas empresas, recebam ampla variedade de conteúdos e ferramentas por meio de sistemas e suporte. "[Eduardo.Inf.Br](https://informatizar.netlify.app/)".
+
+---
+
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
