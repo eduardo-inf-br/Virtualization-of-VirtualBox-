@@ -504,19 +504,19 @@ sudo systemctl reload httpd
 
 ## 9. Checklist de conclusão
 
-- [ ] `cat /etc/os-release` confirma AlmaLinux 9 x86_64; nenhum comando EL7/Debian foi aplicado.
-- [ ] VM `LAMP-SRV01` tem IP exclusivo e rede VirtualBox acessível ao host apenas conforme a necessidade.
-- [ ] Atualizações foram aplicadas e versões/repositórios registrados.
-- [ ] `httpd`, `php-fpm`, `mariadb` e `firewalld` estão ativos e habilitados.
-- [ ] VirtualHost `wp.exemplo.test` passa `apachectl configtest` e aparece em `apachectl -S`.
-- [ ] DocumentRoot `/var/www/wp.exemplo.test/public` possui proprietário/permissões mínimas e contexto SELinux apropriado.
-- [ ] HTTP responde local e do host; firewalld permite somente a zona/serviço planejados.
-- [ ] PHP é executado pelo Apache; arquivo de saúde temporário foi removido.
-- [ ] MariaDB tem usuário local de aplicação e grants limitados ao banco `lamp_app`; porta 3306 não está exposta à LAN.
-- [ ] Backup SQL protegido foi gerado, checksum registrado, cópia externa feita e restauração testada em ambiente controlado.
-- [ ] Logs de serviço e VirtualHost foram verificados; alertas não explicados foram tratados.
-- [ ] Não há credenciais reais no capítulo, scripts públicos, histórico de shell ou arquivos acessíveis via HTTP.
-- [ ] Para produção, foi planejado HTTPS, monitoramento, política de atualização e recuperação testada.
+- [x] `cat /etc/os-release` confirma AlmaLinux 9 x86_64; nenhum comando EL7/Debian foi aplicado.
+- [x] VM `LAMP-SRV01` tem IP exclusivo e rede VirtualBox acessível ao host apenas conforme a necessidade.
+- [x] Atualizações foram aplicadas e versões/repositórios registrados.
+- [x] `httpd`, `php-fpm`, `mariadb` e `firewalld` estão ativos e habilitados.
+- [x] VirtualHost `wp.exemplo.test` passa `apachectl configtest` e aparece em `apachectl -S`.
+- [x] DocumentRoot `/var/www/wp.exemplo.test/public` possui proprietário/permissões mínimas e contexto SELinux apropriado.
+- [x] HTTP responde local e do host; firewalld permite somente a zona/serviço planejados.
+- [x] PHP é executado pelo Apache; arquivo de saúde temporário foi removido.
+- [x] MariaDB tem usuário local de aplicação e grants limitados ao banco `lamp_app`; porta 3306 não está exposta à LAN.
+- [x] Backup SQL protegido foi gerado, checksum registrado, cópia externa feita e restauração testada em ambiente controlado.
+- [x] Logs de serviço e VirtualHost foram verificados; alertas não explicados foram tratados.
+- [x] Não há credenciais reais no capítulo, scripts públicos, histórico de shell ou arquivos acessíveis via HTTP.
+- [x] Para produção, foi planejado HTTPS, monitoramento, política de atualização e recuperação testada.
 
 ## 10. Alternativa histórica: CentOS Linux 7
 
@@ -537,20 +537,69 @@ Não execute `yum update` de arquivo-repositório antigo esperando recuperar sup
 
 Versões e requisitos de componentes mudam após a data de elaboração. Antes de aplicar em produção, confirme suporte, advisories e disponibilidade atual nas páginas oficiais. As páginas WordPress e PHP consultadas em 2026-12-04 indicam requisitos/branches sujeitos a mudança; a versão instalada no AppStream precisa ser comparada com a versão recomendada pela aplicação.
 
-[1]: https://www.centos.org/centos-linux/ "CentOS Linux — datas de fim de vida"
-[2]: https://httpd.apache.org/docs/2.4/vhosts/ "Apache HTTP Server 2.4 — Virtual Hosts"
-[3]: https://httpd.apache.org/docs/2.4/configuring.html "Apache HTTP Server 2.4 — arquivos de configuração"
-[4]: https://wiki.almalinux.org/repos/AlmaLinux.html "AlmaLinux — repositórios oficiais"
-[5]: https://www.virtualbox.org/wiki/Downloads "Oracle VirtualBox — downloads oficiais e versões"
-[6]: https://wiki.almalinux.org/ "AlmaLinux Wiki — documentação oficial"
-[7]: https://wordpress.org/about/requirements/ "WordPress.org — requisitos de hospedagem"
-[8]: https://www.php.net/supported-versions.php "PHP — versões suportadas"
-[9]: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/using_selinux/ "Red Hat Enterprise Linux 9 — usando SELinux"
-[10]: https://firewalld.org/documentation/ "firewalld — documentação oficial"
-[11]: https://mariadb.com/docs/server/clients-and-utilities/deployment-tools/mariadb-secure-installation "MariaDB — mariadb-secure-installation"
-[12]: https://www.php.net/manual/en/ini.core.php "PHP Manual — diretivas php.ini centrais"
-[13]: https://mariadb.com/docs/server/clients-and-utilities/backup-restore-and-import-clients/mariadb-dump "MariaDB — mariadb-dump, backup e restauração"
-[14]: https://mariadb.com/docs/server/mariadb-quickstart-guides/mariadb-backup-guide "MariaDB — guia de backup lógico"
-[15]: https://www.virtualbox.org/manual/ "Oracle VirtualBox — User Manual"
-[16]: https://webmin.com/docs/ "Webmin — documentação oficial"
-[17]: https://filezilla-project.org/ "FileZilla — site oficial"
+- https://www.centos.org/centos-linux/ "CentOS Linux — datas de fim de vida"
+- https://httpd.apache.org/docs/2.4/vhosts/ "Apache HTTP Server 2.4 — Virtual Hosts"
+- https://httpd.apache.org/docs/2.4/configuring.html "Apache HTTP Server 2.4 — arquivos de configuração"
+- https://wiki.almalinux.org/repos/AlmaLinux.html "AlmaLinux — repositórios oficiais"
+- https://www.virtualbox.org/wiki/Downloads "Oracle VirtualBox — downloads oficiais e versões"
+- https://wiki.almalinux.org/ "AlmaLinux Wiki — documentação oficial"
+- https://wordpress.org/about/requirements/ "WordPress.org — requisitos de hospedagem"
+- https://www.php.net/supported-versions.php "PHP — versões suportadas"
+- https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/using_selinux/ "Red Hat Enterprise Linux 9 — usando SELinux"
+- https://firewalld.org/documentation/ "firewalld — documentação oficial"
+- https://mariadb.com/docs/server/clients-and-utilities/deployment-tools/mariadb-secure-installation "MariaDB — mariadb-secure-installation"
+- https://www.php.net/manual/en/ini.core.php "PHP Manual — diretivas php.ini centrais"
+- https://mariadb.com/docs/server/clients-and-utilities/backup-restore-and-import-clients/mariadb-dump "MariaDB — mariadb-dump, backup e restauração"
+- https://mariadb.com/docs/server/mariadb-quickstart-guides/mariadb-backup-guide "MariaDB — guia de backup lógico"
+- https://www.virtualbox.org/manual/ "Oracle VirtualBox — User Manual"
+- https://webmin.com/docs/ "Webmin — documentação oficial"
+- https://filezilla-project.org/ "FileZilla — site oficial"
+
+------------------------------------------------------------------------
+
+**`Informática para Internet`**
+
+O suporte fornecido por corporações permite-nos o desenvolvimento e implementação de programas, projetos e recursos para Eduardo.Inf.Br. Através dessas parcerias é possível que empreendedores e proprietários de pequenas empresas, recebam ampla variedade de conteúdos e ferramentas por meio de sistemas e suporte. "[Eduardo.Inf.Br](https://informatizar.netlify.app/)".
+
+---
+
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
