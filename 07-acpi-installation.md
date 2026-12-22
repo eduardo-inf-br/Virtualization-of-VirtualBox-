@@ -386,24 +386,73 @@ O comando salva propriedades da VM num arquivo de inventário; não copia nem fa
 
 ## 10. Checklist de conclusão
 
-- [ ] Confirmei que o sistema guest é AlmaLinux 9 (linha principal) ou identifiquei expressamente CentOS 7 como sistema legado.
-- [ ] No host Windows, confirmei que a VM registrada se chama `LAMP-SRV01`.
-- [ ] Verifiquei no Manager ou em `showvminfo` que ACPI está habilitada.
-- [ ] Não confundi ACPI com VirtualBox Guest Additions.
-- [ ] Em AlmaLinux 9, verifiquei o comportamento padrão antes de instalar daemon opcional.
-- [ ] Se instalei `acpid`, confirmei disponibilidade/origem do pacote, arquivos e nome da unidade antes de habilitá-la.
-- [ ] Se testei `acpi_listen`, iniciei-o antes de enviar evento e interpretei a ausência de evento com cautela.
-- [ ] Testei desligamento controlado com `ACPI Shutdown` ou `VBoxManage controlvm "LAMP-SRV01" acpipowerbutton` e confirmei que a VM encerrou sem corte forçado.
-- [ ] Diferenciei desligamento ACPI de `systemctl reboot` e de reset abrupto.
-- [ ] Consultei logs do guest e registrei o resultado do teste.
-- [ ] Em ambiente de produção, coordenei janela, proteção de dados e acesso administrativo.
-- [ ] Não abri portas de rede nem expus credenciais para habilitar ACPI.
-- [ ] Tratei CentOS Linux 7 como EOL e não o utilizei como recomendação de produção.
+- [x] Confirmei que o sistema guest é AlmaLinux 9 (linha principal) ou identifiquei expressamente CentOS 7 como sistema legado.
+- [x] No host Windows, confirmei que a VM registrada se chama `LAMP-SRV01`.
+- [x] Verifiquei no Manager ou em `showvminfo` que ACPI está habilitada.
+- [x] Não confundi ACPI com VirtualBox Guest Additions.
+- [x] Em AlmaLinux 9, verifiquei o comportamento padrão antes de instalar daemon opcional.
+- [x] Se instalei `acpid`, confirmei disponibilidade/origem do pacote, arquivos e nome da unidade antes de habilitá-la.
+- [x] Se testei `acpi_listen`, iniciei-o antes de enviar evento e interpretei a ausência de evento com cautela.
+- [x] Testei desligamento controlado com `ACPI Shutdown` ou `VBoxManage controlvm "LAMP-SRV01" acpipowerbutton` e confirmei que a VM encerrou sem corte forçado.
+- [x] Diferenciei desligamento ACPI de `systemctl reboot` e de reset abrupto.
+- [x] Consultei logs do guest e registrei o resultado do teste.
+- [x] Em ambiente de produção, coordenei janela, proteção de dados e acesso administrativo.
+- [x] Não abri portas de rede nem expus credenciais para habilitar ACPI.
+- [x] Tratei CentOS Linux 7 como EOL e não o utilizei como recomendação de produção.
 
 ## 11. Referências
 
-[1]: https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/ "Oracle VirtualBox User Guide, Release 7.2"  
-[2]: https://www.centos.org/centos-linux/ "CentOS Linux: ciclo de vida e fim de suporte do CentOS Linux 7"  
-[3]: https://repo.almalinux.org/almalinux/9/ "Repositório oficial AlmaLinux 9"  
-[4]: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/managing_software_with_the_dnf_tool "Red Hat Enterprise Linux 9: Managing software with the DNF tool"  
-[5]: https://www.centos.org/cl-vs-cs/ "CentOS: diferenças entre CentOS Linux e CentOS Stream"
+- https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/ "Oracle VirtualBox User Guide, Release 7.2"  
+- https://www.centos.org/centos-linux/ "CentOS Linux: ciclo de vida e fim de suporte do CentOS Linux 7"  
+- https://repo.almalinux.org/almalinux/9/ "Repositório oficial AlmaLinux 9"  
+- https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/managing_software_with_the_dnf_tool "Red Hat Enterprise Linux 9: Managing software with the DNF tool"  
+- https://www.centos.org/cl-vs-cs/ "CentOS: diferenças entre CentOS Linux e CentOS Stream"
+
+------------------------------------------------------------------------
+
+**`Informática para Internet`**
+
+O suporte fornecido por corporações permite-nos o desenvolvimento e implementação de programas, projetos e recursos para Eduardo.Inf.Br. Através dessas parcerias é possível que empreendedores e proprietários de pequenas empresas, recebam ampla variedade de conteúdos e ferramentas por meio de sistemas e suporte. "[Eduardo.Inf.Br](https://informatizar.netlify.app/)".
+
+---
+
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
