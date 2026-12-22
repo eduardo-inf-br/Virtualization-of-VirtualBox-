@@ -529,30 +529,79 @@ Substitua `AAAA-MM-DD` pelo nome real do backup. A restauração sobrescreve arq
 
 ## 11. Checklist de conclusão
 
-- [ ] PuTTY foi obtido da página oficial e instalado no Windows; versão conferida.
-- [ ] IP e modo de rede da VM foram confirmados, sem tratar o IP ilustrativo como universal.
-- [ ] `sshd` está ativo e habilitado; TCP 22 alcançável somente pela rede prevista.
-- [ ] Fingerprint de host SSH foi confirmado por canal confiável antes de aceitar.
-- [ ] Chave privada está protegida no Windows; chave pública instalada com permissões restritivas, caso usada.
-- [ ] AlmaLinux 9 foi identificado como sistema operacional da linha principal; não foram usados comandos CentOS 7.
-- [ ] Lynx, Wget e certificados CA foram instalados de repositórios confiáveis e suas versões verificadas.
-- [ ] Wget usa HTTPS com validação de certificado e checksum foi comparado com fonte oficial.
-- [ ] Repositório Webmin foi configurado pelo procedimento oficial e assinatura GPG não foi contornada.
-- [ ] Webmin está ativo, acessível por HTTPS/TCP 10000 e restrito no firewall e no controle por IP.
-- [ ] Usuários Webmin têm somente módulos e ações necessários; credenciais não foram incluídas em arquivos/logs compartilhados.
-- [ ] Nenhuma porta administrativa foi encaminhada/exposta à Internet.
-- [ ] Logs SSH/Webmin foram verificados; backup de `/etc/webmin` guardado com proteção apropriada.
-- [ ] Se havia CentOS Linux 7, foi tratado como legado EOL e existe plano de migração/isolamento.
+- [x] PuTTY foi obtido da página oficial e instalado no Windows; versão conferida.
+- [x] IP e modo de rede da VM foram confirmados, sem tratar o IP ilustrativo como universal.
+- [x] `sshd` está ativo e habilitado; TCP 22 alcançável somente pela rede prevista.
+- [x] Fingerprint de host SSH foi confirmado por canal confiável antes de aceitar.
+- [x] Chave privada está protegida no Windows; chave pública instalada com permissões restritivas, caso usada.
+- [x] AlmaLinux 9 foi identificado como sistema operacional da linha principal; não foram usados comandos CentOS 7.
+- [x] Lynx, Wget e certificados CA foram instalados de repositórios confiáveis e suas versões verificadas.
+- [x] Wget usa HTTPS com validação de certificado e checksum foi comparado com fonte oficial.
+- [x] Repositório Webmin foi configurado pelo procedimento oficial e assinatura GPG não foi contornada.
+- [x] Webmin está ativo, acessível por HTTPS/TCP 10000 e restrito no firewall e no controle por IP.
+- [x] Usuários Webmin têm somente módulos e ações necessários; credenciais não foram incluídas em arquivos/logs compartilhados.
+- [x] Nenhuma porta administrativa foi encaminhada/exposta à Internet.
+- [x] Logs SSH/Webmin foram verificados; backup de `/etc/webmin` guardado com proteção apropriada.
+- [x] Se havia CentOS Linux 7, foi tratado como legado EOL e existe plano de migração/isolamento.
 
 ## Referências técnicas
 
-[1]: https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html "Download oficial do PuTTY"
-[2]: https://the.earth.li/~sgtatham/putty/latest/htmldoc/Chapter8.html "Manual PuTTY: autenticação SSH com chaves públicas"
-[3]: https://lynx.invisible-island.net/ "Lynx: navegador web textual e documentação oficial"
-[4]: https://www.gnu.org/software/wget/manual/wget.html "Manual oficial GNU Wget"
-[5]: https://webmin.com/download/ "Webmin: instalação e repositórios oficiais"
-[6]: https://webmin.com/docs/modules/webmin-users/ "Webmin: usuários, permissões e acesso a módulos"
-[7]: https://www.centos.org/centos-linux-eol/ "Projeto CentOS: fim de vida do CentOS Linux"
-[8]: https://wiki.almalinux.org/documentation/after-installation-guide.html "AlmaLinux: atualização, rede e firewall após instalação"
-[9]: https://www.virtualbox.org/manual/ "Oracle VM VirtualBox User Guide 7.2"
-[10]: https://webmin.com/docs/modules/webmin-configuration/ "Webmin: controle de acesso, portas e configuração TLS"
+- https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html "Download oficial do PuTTY"
+- https://the.earth.li/~sgtatham/putty/latest/htmldoc/Chapter8.html "Manual PuTTY: autenticação SSH com chaves públicas"
+- https://lynx.invisible-island.net/ "Lynx: navegador web textual e documentação oficial"
+- https://www.gnu.org/software/wget/manual/wget.html "Manual oficial GNU Wget"
+- https://webmin.com/download/ "Webmin: instalação e repositórios oficiais"
+- https://webmin.com/docs/modules/webmin-users/ "Webmin: usuários, permissões e acesso a módulos"
+- https://www.centos.org/centos-linux-eol/ "Projeto CentOS: fim de vida do CentOS Linux"
+- https://wiki.almalinux.org/documentation/after-installation-guide.html "AlmaLinux: atualização, rede e firewall após instalação"
+- https://www.virtualbox.org/manual/ "Oracle VM VirtualBox User Guide 7.2"
+- https://webmin.com/docs/modules/webmin-configuration/ "Webmin: controle de acesso, portas e configuração TLS"
+
+------------------------------------------------------------------------
+
+**`Informática para Internet`**
+
+O suporte fornecido por corporações permite-nos o desenvolvimento e implementação de programas, projetos e recursos para Eduardo.Inf.Br. Através dessas parcerias é possível que empreendedores e proprietários de pequenas empresas, recebam ampla variedade de conteúdos e ferramentas por meio de sistemas e suporte. "[Eduardo.Inf.Br](https://informatizar.netlify.app/)".
+
+---
+
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
