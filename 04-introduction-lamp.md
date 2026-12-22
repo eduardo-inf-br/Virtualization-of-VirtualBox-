@@ -40,7 +40,7 @@ LAMP é uma combinação de componentes, não um único produto nem um instalado
 
 Uma aplicação simples pode servir páginas estáticas sem PHP nem banco. Em uma aplicação dinâmica, como WordPress, PHP interpreta o código e consulta o banco a cada operação que exige conteúdo persistido. O HTML resultante volta por Apache ao navegador. O navegador não recebe o código PHP-fonte nem conversa diretamente com a porta do banco: a separação reduz exposição e centraliza controle de acesso.
 
-```mermaid
+```code
 flowchart LR
     B[Windows 10/11: navegador ou cliente HTTP] -->|HTTP 80 / HTTPS 443| V[VirtualBox: rede configurada]
     V --> VM[VM LAMP-SRV01: AlmaLinux 9 x86_64]
@@ -357,34 +357,83 @@ Executar com usuário de sistema autorizado a gravar em `/var/backups` (diretór
 
 ## 12. Checklist de conclusão
 
-- [ ] A VM `LAMP-SRV01` está identificada como x86_64 e a distribuição foi verificada por `/etc/os-release`.
-- [ ] AlmaLinux 9 foi adotado como linha principal; CentOS Linux 7 foi marcado como EOL desde 30-06-2024 e exclusivamente histórico.
-- [ ] Usuário `adminlab` usa `sudo`; credenciais não foram inseridas no capítulo nem em comandos/histórico.
-- [ ] Endereço IP corresponde à topologia real do VirtualBox, sem conflito com o segmento.
-- [ ] O fluxo navegador → HTTP(S) → Apache → PHP → banco foi compreendido e as portas estão documentadas.
-- [ ] Apache/PHP/banco presentes foram identificados com versão e método de integração efetivos; versões estão dentro do suporte e dos requisitos da aplicação.
-- [ ] Caminhos RHEL de configuração, conteúdo, dados e logs foram confirmados no sistema, sem presumir layout de pacote alternativo.
-- [ ] Apache passou por `apachectl configtest`; o VirtualHost, se aplicado, foi confirmado por `apachectl -S`.
-- [ ] Resolução local e acesso TCP foram testados pelo host sem expor o banco ou interfaces administrativas.
-- [ ] `firewalld` e SELinux continuam ativos e regras correspondem somente ao escopo necessário.
-- [ ] Logs de Apache e serviços de backend podem ser consultados e nenhuma informação sensível foi publicada.
-- [ ] Backup/restauração foram tratados como tarefa operacional que exige cópia externa e teste de recuperação.
+- [x] A VM `LAMP-SRV01` está identificada como x86_64 e a distribuição foi verificada por `/etc/os-release`.
+- [x] AlmaLinux 9 foi adotado como linha principal; CentOS Linux 7 foi marcado como EOL desde 30-06-2024 e exclusivamente histórico.
+- [x] Usuário `adminlab` usa `sudo`; credenciais não foram inseridas no capítulo nem em comandos/histórico.
+- [x] Endereço IP corresponde à topologia real do VirtualBox, sem conflito com o segmento.
+- [x] O fluxo navegador → HTTP(S) → Apache → PHP → banco foi compreendido e as portas estão documentadas.
+- [x] Apache/PHP/banco presentes foram identificados com versão e método de integração efetivos; versões estão dentro do suporte e dos requisitos da aplicação.
+- [x] Caminhos RHEL de configuração, conteúdo, dados e logs foram confirmados no sistema, sem presumir layout de pacote alternativo.
+- [x] Apache passou por `apachectl configtest`; o VirtualHost, se aplicado, foi confirmado por `apachectl -S`.
+- [x] Resolução local e acesso TCP foram testados pelo host sem expor o banco ou interfaces administrativas.
+- [x] `firewalld` e SELinux continuam ativos e regras correspondem somente ao escopo necessário.
+- [x] Logs de Apache e serviços de backend podem ser consultados e nenhuma informação sensível foi publicada.
+- [x] Backup/restauração foram tratados como tarefa operacional que exige cópia externa e teste de recuperação.
 
 ## 13. Referências
 
 As páginas e versões mudam. A data deste capítulo é 2026-12-04; antes de instalar ou atualizar, consulte as páginas oficiais e confirme versões, suporte, pacotes e requisitos do seu repositório.
 
-[1]: https://wiki.almalinux.org/release-notes/ "AlmaLinux OS Release Notes e ciclo de vida"
-[2]: https://www.centos.org/centos-linux/ "CentOS Linux e data de fim de vida"
-[3]: https://httpd.apache.org/docs/2.4/ "Apache HTTP Server 2.4 Documentation"
-[4]: https://www.php.net/supported-versions.php "PHP Supported Versions"
-[5]: https://wordpress.org/about/requirements/ "WordPress Requirements"
-[6]: https://mariadb.com/docs/server/mariadb-quickstart-guides/mariadb-connecting-guide "MariaDB Connecting Guide e porta padrão"
-[7]: https://dev.mysql.com/doc/refman/8.4/en/ "MySQL 8.4 Reference Manual"
-[8]: https://www.virtualbox.org/manual/ "Oracle VirtualBox User Guide Release 7.2"
-[9]: https://www.php.net/manual/en/install.fpm.php "PHP-FPM Installation and Configuration"
-[10]: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_firewalls_and_packet_filters/using-and-configuring-firewalld_firewall-packet-filters "RHEL 9 Configuring firewalld"
-[11]: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/deploying_web_servers_and_reverse_proxies/setting-apache-http-server_deploying-web-servers-and-reverse-proxies "RHEL 9 Apache HTTP Server deployment"
-[12]: https://webmin.com/docs/ "Webmin Documentation"
-[13]: https://filezilla-project.org/ "FileZilla Client e documentação oficial"
-[14]: https://wiki.rockylinux.org/ "Rocky Linux Wiki e documentação oficial"
+- https://wiki.almalinux.org/release-notes/ "AlmaLinux OS Release Notes e ciclo de vida"
+- https://www.centos.org/centos-linux/ "CentOS Linux e data de fim de vida"
+- https://httpd.apache.org/docs/2.4/ "Apache HTTP Server 2.4 Documentation"
+- https://www.php.net/supported-versions.php "PHP Supported Versions"
+- https://wordpress.org/about/requirements/ "WordPress Requirements"
+- https://mariadb.com/docs/server/mariadb-quickstart-guides/mariadb-connecting-guide "MariaDB Connecting Guide e porta padrão"
+- https://dev.mysql.com/doc/refman/8.4/en/ "MySQL 8.4 Reference Manual"
+- https://www.virtualbox.org/manual/ "Oracle VirtualBox User Guide Release 7.2"
+- https://www.php.net/manual/en/install.fpm.php "PHP-FPM Installation and Configuration"
+- https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_firewalls_and_packet_filters/using-and-configuring-firewalld_firewall-packet-filters "RHEL 9 Configuring firewalld"
+- https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/deploying_web_servers_and_reverse_proxies/setting-apache-http-server_deploying-web-servers-and-reverse-proxies "RHEL 9 Apache HTTP Server deployment"
+- https://webmin.com/docs/ "Webmin Documentation"
+- https://filezilla-project.org/ "FileZilla Client e documentação oficial"
+- https://wiki.rockylinux.org/ "Rocky Linux Wiki e documentação oficial"
+
+------------------------------------------------------------------------
+
+**`Informática para Internet`**
+
+O suporte fornecido por corporações permite-nos o desenvolvimento e implementação de programas, projetos e recursos para Eduardo.Inf.Br. Através dessas parcerias é possível que empreendedores e proprietários de pequenas empresas, recebam ampla variedade de conteúdos e ferramentas por meio de sistemas e suporte. "[Eduardo.Inf.Br](https://informatizar.netlify.app/)".
+
+---
+
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
