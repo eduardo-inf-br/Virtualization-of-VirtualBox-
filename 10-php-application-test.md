@@ -554,30 +554,79 @@ Substitua `ARQUIVO-VALIDADO.sql` pelo nome existente após conferir `ls -l`. Par
 
 ## 11. Checklist de conclusão
 
-- [ ] Confirmei AlmaLinux 9 x86_64 e não misturei comandos de CentOS 7.
-- [ ] Verifiquei o estado do Apache, PHP, driver `pdo_mysql` e banco antes de alterar pacotes.
-- [ ] Criei o banco `php_teste`, tabela `clientes_teste` e dados fictícios.
-- [ ] Criei usuário SQL não administrativo e validei `SHOW GRANTS` com privilégio restrito.
-- [ ] Armazenei a credencial real apenas em `/etc/php-app-lab/db.php`, fora do DocumentRoot, com modo/contexto corretos.
-- [ ] Criei `/var/www/html/index.php`, `info.php`, `conexao.php` e `teste-banco.php` com os conteúdos completos indicados.
-- [ ] Validei sintaxe, permissões `root:apache` e rótulos SELinux; mantive SELinux enforcing.
-- [ ] Testei aplicação via HTTP local, navegador Windows e Lynx/curl conforme disponibilidade.
-- [ ] Confirmei que HTML escapa dados e erros ao cliente não expõem segredo, SQL interno ou stack trace.
-- [ ] Inspecionei logs de acesso/erro e resolvi avisos inesperados.
-- [ ] Apaguei `/var/www/html/info.php` e confirmei resposta HTTP 404.
-- [ ] Não expus MariaDB/3306 nem serviços administrativos à rede sem necessidade.
-- [ ] Se fiz backup/restauro, validei o dump, protegi o arquivo e testei em ambiente adequado.
+- [x] Confirmei AlmaLinux 9 x86_64 e não misturei comandos de CentOS 7.
+- [x] Verifiquei o estado do Apache, PHP, driver `pdo_mysql` e banco antes de alterar pacotes.
+- [x] Criei o banco `php_teste`, tabela `clientes_teste` e dados fictícios.
+- [x] Criei usuário SQL não administrativo e validei `SHOW GRANTS` com privilégio restrito.
+- [x] Armazenei a credencial real apenas em `/etc/php-app-lab/db.php`, fora do DocumentRoot, com modo/contexto corretos.
+- [x] Criei `/var/www/html/index.php`, `info.php`, `conexao.php` e `teste-banco.php` com os conteúdos completos indicados.
+- [x] Validei sintaxe, permissões `root:apache` e rótulos SELinux; mantive SELinux enforcing.
+- [x] Testei aplicação via HTTP local, navegador Windows e Lynx/curl conforme disponibilidade.
+- [x] Confirmei que HTML escapa dados e erros ao cliente não expõem segredo, SQL interno ou stack trace.
+- [x] Inspecionei logs de acesso/erro e resolvi avisos inesperados.
+- [x] Apaguei `/var/www/html/info.php` e confirmei resposta HTTP 404.
+- [x] Não expus MariaDB/3306 nem serviços administrativos à rede sem necessidade.
+- [x] Se fiz backup/restauro, validei o dump, protegi o arquivo e testei em ambiente adequado.
 
 ## 12. Referências
 
 Versões, pacotes, módulos PHP e disponibilidade em repositórios podem mudar. Este capítulo tem data de elaboração 2026-12-04; confirme a documentação oficial no momento da implantação e use a versão compatível com a distribuição/repositório efetivamente habilitado.
 
-[1]: https://www.php.net/manual/en/pdo.prepare.php "PHP Manual — PDO::prepare"
-[2]: https://www.php.net/manual/en/pdo.error-handling.php "PHP Manual — Errors and error handling"
-[3]: https://wiki.almalinux.org/series/LAMP-server.html "AlmaLinux Wiki — Deploy a LAMP server"
-[4]: https://blog.centos.org/2023/04/end-dates-are-coming-for-centos-stream-8-and-centos-linux-7/ "CentOS Blog — End dates for CentOS Stream 8 and CentOS Linux 7"
-[5]: https://mariadb.com/kb/en/grant/ "MariaDB Documentation — GRANT"
-[6]: https://mariadb.com/docs/server/security/securing-mariadb/selinux "MariaDB Documentation — SELinux" 
-[7]: https://www.php.net/manual/en/function.phpinfo.php "PHP Manual — phpinfo"
-[8]: https://www.php.net/manual/en/ref.pdo-mysql.php "PHP Manual — MySQL PDO Driver"
-[9]: https://httpd.apache.org/docs/2.4/logs.html "Apache HTTP Server 2.4 — Log Files"
+- https://www.php.net/manual/en/pdo.prepare.php "PHP Manual — PDO::prepare"
+- https://www.php.net/manual/en/pdo.error-handling.php "PHP Manual — Errors and error handling"
+- https://wiki.almalinux.org/series/LAMP-server.html "AlmaLinux Wiki — Deploy a LAMP server"
+- https://blog.centos.org/2023/04/end-dates-are-coming-for-centos-stream-8-and-centos-linux-7/ "CentOS Blog — End dates for CentOS Stream 8 and CentOS Linux 7"
+- https://mariadb.com/kb/en/grant/ "MariaDB Documentation — GRANT"
+- https://mariadb.com/docs/server/security/securing-mariadb/selinux "MariaDB Documentation — SELinux" 
+- https://www.php.net/manual/en/function.phpinfo.php "PHP Manual — phpinfo"
+- https://www.php.net/manual/en/ref.pdo-mysql.php "PHP Manual — MySQL PDO Driver"
+- https://httpd.apache.org/docs/2.4/logs.html "Apache HTTP Server 2.4 — Log Files"
+
+------------------------------------------------------------------------
+
+**`Informática para Internet`**
+
+O suporte fornecido por corporações permite-nos o desenvolvimento e implementação de programas, projetos e recursos para Eduardo.Inf.Br. Através dessas parcerias é possível que empreendedores e proprietários de pequenas empresas, recebam ampla variedade de conteúdos e ferramentas por meio de sistemas e suporte. "[Eduardo.Inf.Br](https://informatizar.netlify.app/)".
+
+---
+
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
