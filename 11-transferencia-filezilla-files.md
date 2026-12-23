@@ -458,30 +458,79 @@ Restauração pode sobrescrever conteúdo. Não execute extração de arquivo n�
 
 ## 10. Checklist de conclusão
 
-- [ ] Distribuição confirmada como AlmaLinux 9; CentOS Linux 7 tratado somente como sistema histórico EOL.
-- [ ] FileZilla Client instalado da fonte oficial, não FileZilla Server nem pacote de terceiros.
-- [ ] `sshd` ativo e habilitado no boot; `sshd -t` sem erro.
-- [ ] Firewall libera SSH somente na zona e rede necessárias; conectividade TCP testada.
-- [ ] Chave de host verificada por fingerprint confiável.
-- [ ] Conta `deploywp` dedicada, sem sudo e no grupo `webdeploy` apenas se autorizada.
-- [ ] Autenticação testada; chaves privadas permanecem somente no host Windows.
-- [ ] `/var/www/html` confirmado como DocumentRoot antes de aplicar ACL.
-- [ ] Escrita ao webroot limitada ao grupo de implantação; sem `chmod 777` ou `chown` inseguro.
-- [ ] SELinux permanece ativo e os rótulos padrão do document root foram validados.
-- [ ] Upload e download de teste concluídos; fila FileZilla sem falhas.
-- [ ] Arquivo validado por `stat`, `ls -lZ` e resposta HTTP local apropriada.
-- [ ] Logs SSH, FileZilla e Apache revisados; sem erros inexplicados.
-- [ ] Backup fora do webroot disponível e procedimento de restauração conhecido.
-- [ ] Acesso SSH, Webmin, banco de dados e credenciais não foram expostos desnecessariamente.
+- [x] Distribuição confirmada como AlmaLinux 9; CentOS Linux 7 tratado somente como sistema histórico EOL.
+- [x] FileZilla Client instalado da fonte oficial, não FileZilla Server nem pacote de terceiros.
+- [x] `sshd` ativo e habilitado no boot; `sshd -t` sem erro.
+- [x] Firewall libera SSH somente na zona e rede necessárias; conectividade TCP testada.
+- [x] Chave de host verificada por fingerprint confiável.
+- [x] Conta `deploywp` dedicada, sem sudo e no grupo `webdeploy` apenas se autorizada.
+- [x] Autenticação testada; chaves privadas permanecem somente no host Windows.
+- [x] `/var/www/html` confirmado como DocumentRoot antes de aplicar ACL.
+- [x] Escrita ao webroot limitada ao grupo de implantação; sem `chmod 777` ou `chown` inseguro.
+- [x] SELinux permanece ativo e os rótulos padrão do document root foram validados.
+- [x] Upload e download de teste concluídos; fila FileZilla sem falhas.
+- [x] Arquivo validado por `stat`, `ls -lZ` e resposta HTTP local apropriada.
+- [x] Logs SSH, FileZilla e Apache revisados; sem erros inexplicados.
+- [x] Backup fora do webroot disponível e procedimento de restauração conhecido.
+- [x] Acesso SSH, Webmin, banco de dados e credenciais não foram expostos desnecessariamente.
 
 ## 11. Referências
 
 As versões de FileZilla e dos pacotes AlmaLinux podem mudar. Este capítulo foi elaborado em 2026-12-04; confira as páginas oficiais antes de instalar ou aplicar atualização.
 
-[1]: https://filezilla-project.org/download.php?platform=win64 "Download oficial do FileZilla Client para Windows"
-[2]: https://wiki.filezilla-project.org/FileZilla_Client_Tutorial_%28en%29 "Tutorial oficial do FileZilla Client"
-[3]: https://wiki.almalinux.org/ "Wiki oficial AlmaLinux"
-[4]: https://www.centos.org/cl-vs-cs/ "CentOS Project — comparação e datas de fim de vida"
-[5]: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/using_selinux/index "Red Hat Enterprise Linux 9 — Using SELinux"
-[6]: https://wiki.filezilla-project.org/Client_Installation "Documentação do projeto FileZilla — instalação do Client"
-[7]: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/configuring-openssh-servers_configuring-basic-system-settings "Red Hat Enterprise Linux 9 — configuração de servidores OpenSSH"
+- https://filezilla-project.org/download.php?platform=win64 "Download oficial do FileZilla Client para Windows"
+- https://wiki.filezilla-project.org/FileZilla_Client_Tutorial_%28en%29 "Tutorial oficial do FileZilla Client"
+- https://wiki.almalinux.org/ "Wiki oficial AlmaLinux"
+- https://www.centos.org/cl-vs-cs/ "CentOS Project — comparação e datas de fim de vida"
+- https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/using_selinux/index "Red Hat Enterprise Linux 9 — Using SELinux"
+- https://wiki.filezilla-project.org/Client_Installation "Documentação do projeto FileZilla — instalação do Client"
+- https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/configuring-openssh-servers_configuring-basic-system-settings "Red Hat Enterprise Linux 9 — configuração de servidores OpenSSH"
+
+------------------------------------------------------------------------
+
+**`Informática para Internet`**
+
+O suporte fornecido por corporações permite-nos o desenvolvimento e implementação de programas, projetos e recursos para Eduardo.Inf.Br. Através dessas parcerias é possível que empreendedores e proprietários de pequenas empresas, recebam ampla variedade de conteúdos e ferramentas por meio de sistemas e suporte. "[Eduardo.Inf.Br](https://informatizar.netlify.app/)".
+
+---
+
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
