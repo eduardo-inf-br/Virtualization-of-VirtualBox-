@@ -160,7 +160,7 @@ Manter cópias independentes do guest: dump consistente do MariaDB, ficheiros Wo
 
 ## Referências técnicas
 
-A [lista temática de referências](REFERENCIAS/referencias-tecnicas.md) centraliza os portais oficiais utilizados nos capítulos. Consulte também as referências ao fim de cada capítulo para os comandos e requisitos específicos.
+A [lista temática de referências](REFERENCES.md) centraliza os portais oficiais utilizados nos capítulos. Consulte também as referências ao fim de cada capítulo para os comandos e requisitos específicos.
 
 ------------------------------------------------------------------------
 
