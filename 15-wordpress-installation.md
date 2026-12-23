@@ -683,38 +683,87 @@ sudo ausearch -m AVC -ts recent
 
 ## 10. Checklist de conclusão
 
-- [ ] VM é AlmaLinux 9 x86_64 atualizado; CentOS Linux 7 não foi usado como plataforma operacional.
-- [ ] PHP instalado está em versão oficialmente recomendada e ainda suportada; extensões exigidas estão carregadas.
-- [ ] MariaDB instalado é 10.11+ (ou MySQL 8.4+); versão foi confirmada no servidor real.
-- [ ] `httpd`, `php-fpm`, `mariadb` e `firewalld` estão ativos e habilitados.
-- [ ] Banco `wordpress` e usuário `wpapp@localhost` foram criados com privilégio apenas no schema necessário.
-- [ ] Pacote foi obtido por HTTPS de WordPress.org, tar validado e checksum/verificação oficial aplicada quando disponível para versão exata; limitação de assinatura ficou registrada.
-- [ ] Arquivos estão em `/srv/www/wp.exemplo.test/public`; core não é gravável pelo Apache; uploads é a única área gravável necessária.
-- [ ] `wp-config.php` contém senha e oito salts exclusivos, não contém placeholders, possui modo `0640` e não é gravável por Apache.
-- [ ] SELinux continua `Enforcing` com contextos web persistentes corretos; não foi desativado.
-- [ ] Apache VirtualHost passa em `httpd -t`, DNS/hosts aponta ao IP correto e vhost responde pelo hostname.
-- [ ] Firewalld permite somente HTTP/HTTPS conforme necessidade; MariaDB 3306 não está exposto.
-- [ ] HTTPS público só foi ativado com domínio público validável e certificado ACME válido; laboratório está identificado como tal.
-- [ ] Instalador concluiu; login administrativo forte, MFA quando disponível, links permanentes e upload foram testados.
-- [ ] Plugins/temas são de origem confiável, removidos componentes não usados e processo de atualização definido.
-- [ ] Backup inclui arquivos e banco, cópia está fora da VM e restauração foi testada.
-- [ ] Logs, monitoramento de espaço/serviços e procedimento de resposta a falhas estão acessíveis à equipe autorizada.
+- [x] VM é AlmaLinux 9 x86_64 atualizado; CentOS Linux 7 não foi usado como plataforma operacional.
+- [x] PHP instalado está em versão oficialmente recomendada e ainda suportada; extensões exigidas estão carregadas.
+- [x] MariaDB instalado é 10.11+ (ou MySQL 8.4+); versão foi confirmada no servidor real.
+- [x] `httpd`, `php-fpm`, `mariadb` e `firewalld` estão ativos e habilitados.
+- [x] Banco `wordpress` e usuário `wpapp@localhost` foram criados com privilégio apenas no schema necessário.
+- [x] Pacote foi obtido por HTTPS de WordPress.org, tar validado e checksum/verificação oficial aplicada quando disponível para versão exata; limitação de assinatura ficou registrada.
+- [x] Arquivos estão em `/srv/www/wp.exemplo.test/public`; core não é gravável pelo Apache; uploads é a única área gravável necessária.
+- [x] `wp-config.php` contém senha e oito salts exclusivos, não contém placeholders, possui modo `0640` e não é gravável por Apache.
+- [x] SELinux continua `Enforcing` com contextos web persistentes corretos; não foi desativado.
+- [x] Apache VirtualHost passa em `httpd -t`, DNS/hosts aponta ao IP correto e vhost responde pelo hostname.
+- [x] Firewalld permite somente HTTP/HTTPS conforme necessidade; MariaDB 3306 não está exposto.
+- [x] HTTPS público só foi ativado com domínio público validável e certificado ACME válido; laboratório está identificado como tal.
+- [x] Instalador concluiu; login administrativo forte, MFA quando disponível, links permanentes e upload foram testados.
+- [x] Plugins/temas são de origem confiável, removidos componentes não usados e processo de atualização definido.
+- [x] Backup inclui arquivos e banco, cópia está fora da VM e restauração foi testada.
+- [x] Logs, monitoramento de espaço/serviços e procedimento de resposta a falhas estão acessíveis à equipe autorizada.
 
 ## 11. Referências
 
 As versões e URLs de download podem mudar. Revise os requisitos e instruções oficiais antes de cada nova implantação. Para instalações de produção, fixe versões e repositórios em processo de mudança, mantenha inventário de componentes e monitore boletins de segurança.
 
-[1]: https://wordpress.org/about/requirements/ "WordPress — Requirements"  
-[2]: https://httpd.apache.org/docs/2.4/vhosts/name-based.html "Apache HTTP Server 2.4 — Name-based Virtual Host Support"  
-[3]: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/using_selinux/index "Red Hat Enterprise Linux 9 — Using SELinux"  
-[4]: https://www.php.net/supported-versions.php "PHP — Supported Versions"  
-[5]: https://wiki.almalinux.org/release-notes/ "AlmaLinux OS — Release Notes and Support Lifecycle"  
-[6]: https://www.centos.org/centos-linux-eol/ "The CentOS Project — CentOS Linux EOL"  
-[7]: https://mariadb.com/docs/server/server-management/install-and-upgrade-mariadb/installing-mariadb/binary-packages/rpm/yum "MariaDB — Installing MariaDB with yum/dnf"  
-[8]: https://developer.wordpress.org/advanced-administration/before-install/howto-install/ "WordPress Developer Resources — How to install WordPress"  
-[9]: https://api.wordpress.org/core/checksums/1.0/ "WordPress.org — Core Checksums API"  
-[10]: https://api.wordpress.org/secret-key/1.1/salt/ "WordPress.org — Secret Key and Salt Generator"  
-[11]: https://certbot.eff.org/instructions "EFF — Certbot Instructions"  
-[12]: https://developer.wordpress.org/advanced-administration/security/hardening/ "WordPress Developer Resources — Hardening WordPress"  
-[13]: https://developer.wordpress.org/advanced-administration/security/backup/ "WordPress Developer Resources — Backups"  
-[14]: https://rpms.remirepo.net/ "Remi's RPM repository — Enterprise Linux packages"
+- https://wordpress.org/about/requirements/ "WordPress — Requirements"  
+- https://httpd.apache.org/docs/2.4/vhosts/name-based.html "Apache HTTP Server 2.4 — Name-based Virtual Host Support"  
+- https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/using_selinux/index "Red Hat Enterprise Linux 9 — Using SELinux"  
+- https://www.php.net/supported-versions.php "PHP — Supported Versions"  
+- https://wiki.almalinux.org/release-notes/ "AlmaLinux OS — Release Notes and Support Lifecycle"  
+- https://www.centos.org/centos-linux-eol/ "The CentOS Project — CentOS Linux EOL"  
+- https://mariadb.com/docs/server/server-management/install-and-upgrade-mariadb/installing-mariadb/binary-packages/rpm/yum "MariaDB — Installing MariaDB with yum/dnf"  
+- https://developer.wordpress.org/advanced-administration/before-install/howto-install/ "WordPress Developer Resources — How to install WordPress"  
+- https://api.wordpress.org/core/checksums/1.0/ "WordPress.org — Core Checksums API"  
+- https://api.wordpress.org/secret-key/1.1/salt/ "WordPress.org — Secret Key and Salt Generator"  
+- https://certbot.eff.org/instructions "EFF — Certbot Instructions"  
+- https://developer.wordpress.org/advanced-administration/security/hardening/ "WordPress Developer Resources — Hardening WordPress"  
+- https://developer.wordpress.org/advanced-administration/security/backup/ "WordPress Developer Resources — Backups"  
+- https://rpms.remirepo.net/ "Remi's RPM repository — Enterprise Linux packages"
+
+------------------------------------------------------------------------
+
+**`Informática para Internet`**
+
+O suporte fornecido por corporações permite-nos o desenvolvimento e implementação de programas, projetos e recursos para Eduardo.Inf.Br. Através dessas parcerias é possível que empreendedores e proprietários de pequenas empresas, recebam ampla variedade de conteúdos e ferramentas por meio de sistemas e suporte. "[Eduardo.Inf.Br](https://informatizar.netlify.app/)".
+
+---
+
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
