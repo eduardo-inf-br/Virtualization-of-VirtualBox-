@@ -492,24 +492,73 @@ Se a rede upstream ou o IP planejado tiver mudado, substitua pelos dados aprovad
 
 ## 13. Checklist de conclusão
 
-- [ ] Confirmei que a VM executa AlmaLinux 9 e que NetworkManager está ativo.
-- [ ] Identifiquei a interface e o perfil reais; não presumi `enp0s3` sem conferência.
-- [ ] Confirmei com a rede upstream que `192.168.10.0/24`, gateway `.1` e IP `.100` são válidos e que o endereço não está em uso.
-- [ ] Escolhi Bridge para acesso direto desde o Windows na LAN; entendi que NAT exige encaminhamento para conexões de entrada e não expõe diretamente o IP interno do guest.
-- [ ] Criei/ajustei perfil persistente `LAMP-SRV01-static` usando `nmcli` e `sudo`.
-- [ ] Validei `192.168.10.100/24`, gateway `192.168.10.1`, DNS `1.1.1.1` e `8.8.8.8`, além da rota padrão.
-- [ ] Mantive `firewalld` habilitado e autorizei somente serviços necessários na zona efetiva.
-- [ ] Testei link, gateway, rota externa, resolução DNS e acesso TCP a partir do Windows conforme serviços existentes.
-- [ ] Reiniciei em janela controlada e confirmei persistência do perfil e das rotas.
-- [ ] Guardei backup protegido e instruções de recuperação; não incluí credenciais reais.
-- [ ] Se encontrei CentOS Linux 7, tratei-o como legado sem suporte desde 30-06-2024 e planejei migração.
+- [x] Confirmei que a VM executa AlmaLinux 9 e que NetworkManager está ativo.
+- [x] Identifiquei a interface e o perfil reais; não presumi `enp0s3` sem conferência.
+- [x] Confirmei com a rede upstream que `192.168.10.0/24`, gateway `.1` e IP `.100` são válidos e que o endereço não está em uso.
+- [x] Escolhi Bridge para acesso direto desde o Windows na LAN; entendi que NAT exige encaminhamento para conexões de entrada e não expõe diretamente o IP interno do guest.
+- [x] Criei/ajustei perfil persistente `LAMP-SRV01-static` usando `nmcli` e `sudo`.
+- [x] Validei `192.168.10.100/24`, gateway `192.168.10.1`, DNS `1.1.1.1` e `8.8.8.8`, além da rota padrão.
+- [x] Mantive `firewalld` habilitado e autorizei somente serviços necessários na zona efetiva.
+- [x] Testei link, gateway, rota externa, resolução DNS e acesso TCP a partir do Windows conforme serviços existentes.
+- [x] Reiniciei em janela controlada e confirmei persistência do perfil e das rotas.
+- [x] Guardei backup protegido e instruções de recuperação; não incluí credenciais reais.
+- [x] Se encontrei CentOS Linux 7, tratei-o como legado sem suporte desde 30-06-2024 e planejei migração.
 
 ## 14. Referências
 
 As páginas de produto e documentação evoluem. Esta edição foi elaborada em 2026-12-04; confirme sempre a documentação e os requisitos da versão efetivamente instalada antes de mudanças.
 
-[1]: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/assembly_configuring-and-managing-network-access_configuring-basic-system-settings "Red Hat Enterprise Linux 9 — Configuring and managing network access"
-[2]: https://www.virtualbox.org/manual/ch06.html "Oracle VM VirtualBox User Manual — Virtual Networking"
-[3]: https://www.centos.org/centos-linux/ "The CentOS Project — CentOS Linux e datas de fim de vida"
-[4]: https://wiki.almalinux.org/release-notes/ "AlmaLinux OS Wiki — Release Notes e ciclo de suporte"
-[5]: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_firewalls_and_packet_filters/ "Red Hat Enterprise Linux 9 — Configuring firewalls and packet filters"
+- https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_basic_system_settings/assembly_configuring-and-managing-network-access_configuring-basic-system-settings "Red Hat Enterprise Linux 9 — Configuring and managing network access"
+- https://www.virtualbox.org/manual/ch06.html "Oracle VM VirtualBox User Manual — Virtual Networking"
+- https://www.centos.org/centos-linux/ "The CentOS Project — CentOS Linux e datas de fim de vida"
+- https://wiki.almalinux.org/release-notes/ "AlmaLinux OS Wiki — Release Notes e ciclo de suporte"
+- https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_firewalls_and_packet_filters/ "Red Hat Enterprise Linux 9 — Configuring firewalls and packet filters"
+
+------------------------------------------------------------------------
+
+**`Informática para Internet`**
+
+O suporte fornecido por corporações permite-nos o desenvolvimento e implementação de programas, projetos e recursos para Eduardo.Inf.Br. Através dessas parcerias é possível que empreendedores e proprietários de pequenas empresas, recebam ampla variedade de conteúdos e ferramentas por meio de sistemas e suporte. "[Eduardo.Inf.Br](https://informatizar.netlify.app/)".
+
+---
+
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
