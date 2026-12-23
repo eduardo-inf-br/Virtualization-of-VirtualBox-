@@ -445,26 +445,75 @@ As mensagens de import/export ficam no terminal ou na interface acionada; preser
 
 ## 13. Checklist de conclusão
 
-- [ ] Confirmei versão do VirtualBox no host de origem e consultei o manual da mesma geração.
-- [ ] Identifiquei corretamente o convidado. AlmaLinux 9 é a linha principal; CentOS Linux 7 está marcado como EOL histórico.
-- [ ] Conferi estado, discos, rede e serviços da VM antes da exportação.
-- [ ] Pausei gravações e encerrei o convidado com `systemctl poweroff`.
-- [ ] Escolhi OVA ou conjunto OVF conforme necessidade e habilitei manifesto.
-- [ ] A exportação terminou sem erro; os componentes esperados existem e têm tamanho plausível.
-- [ ] Registrei SHA-256 do OVA ou verifiquei manifesto e preservei todos componentes OVF juntos.
-- [ ] Transferi o pacote por canal aprovado e confirmei hash no destino.
-- [ ] Executei dry-run quando usei `VBoxManage import` e revi nome, CPU, memória, discos e diretório.
-- [ ] Importei sem sobrescrever outra VM; ajustei storage e MAC/rede antes do primeiro boot.
-- [ ] Iniciei em rede controlada e verifiquei SO, kernel, discos, interface, rota e hostname.
-- [ ] Testei SSH/HTTP somente nos escopos necessários e revisei serviços/journals/logs.
-- [ ] Validei aplicação e dados com testes próprios, não apenas o boot do sistema.
-- [ ] Registrei versão, data, caminho, hash, responsável e resultado do teste de restauração.
-- [ ] Guardei cópia independente e protegida; não expus credenciais nem serviços administrativos.
+- [x] Confirmei versão do VirtualBox no host de origem e consultei o manual da mesma geração.
+- [x] Identifiquei corretamente o convidado. AlmaLinux 9 é a linha principal; CentOS Linux 7 está marcado como EOL histórico.
+- [x] Conferi estado, discos, rede e serviços da VM antes da exportação.
+- [x] Pausei gravações e encerrei o convidado com `systemctl poweroff`.
+- [x] Escolhi OVA ou conjunto OVF conforme necessidade e habilitei manifesto.
+- [x] A exportação terminou sem erro; os componentes esperados existem e têm tamanho plausível.
+- [x] Registrei SHA-256 do OVA ou verifiquei manifesto e preservei todos componentes OVF juntos.
+- [x] Transferi o pacote por canal aprovado e confirmei hash no destino.
+- [x] Executei dry-run quando usei `VBoxManage import` e revi nome, CPU, memória, discos e diretório.
+- [x] Importei sem sobrescrever outra VM; ajustei storage e MAC/rede antes do primeiro boot.
+- [x] Iniciei em rede controlada e verifiquei SO, kernel, discos, interface, rota e hostname.
+- [x] Testei SSH/HTTP somente nos escopos necessários e revisei serviços/journals/logs.
+- [x] Validei aplicação e dados com testes próprios, não apenas o boot do sistema.
+- [x] Registrei versão, data, caminho, hash, responsável e resultado do teste de restauração.
+- [x] Guardei cópia independente e protegida; não expus credenciais nem serviços administrativos.
 
 ## 14. Referências
 
-[1]: https://www.virtualbox.org/manual/topics/working-with-vms.html "Oracle VirtualBox User Guide 7.2 — Importing and Exporting Virtual Machines"
-[2]: https://www.centos.org/centos-linux/ "CentOS Project — CentOS Linux end-of-life dates"
-[3]: https://wiki.almalinux.org/FAQ.html "AlmaLinux OS Wiki — Frequently Asked Questions and release end of life"
-[4]: https://www.virtualbox.org/wiki/Downloads "Oracle VirtualBox — Downloads, platform packages and User Guide"
-[5]: https://www.virtualbox.org/manual/topics/vboxmanage.html "Oracle VirtualBox User Guide 7.2 — VBoxManage export and import"
+- https://www.virtualbox.org/manual/topics/working-with-vms.html "Oracle VirtualBox User Guide 7.2 — Importing and Exporting Virtual Machines"
+- https://www.centos.org/centos-linux/ "CentOS Project — CentOS Linux end-of-life dates"
+- https://wiki.almalinux.org/FAQ.html "AlmaLinux OS Wiki — Frequently Asked Questions and release end of life"
+- https://www.virtualbox.org/wiki/Downloads "Oracle VirtualBox — Downloads, platform packages and User Guide"
+- https://www.virtualbox.org/manual/topics/vboxmanage.html "Oracle VirtualBox User Guide 7.2 — VBoxManage export and import"
+
+------------------------------------------------------------------------
+
+**`Informática para Internet`**
+
+O suporte fornecido por corporações permite-nos o desenvolvimento e implementação de programas, projetos e recursos para Eduardo.Inf.Br. Através dessas parcerias é possível que empreendedores e proprietários de pequenas empresas, recebam ampla variedade de conteúdos e ferramentas por meio de sistemas e suporte. "[Eduardo.Inf.Br](https://informatizar.netlify.app/)".
+
+---
+
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
