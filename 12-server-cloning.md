@@ -413,28 +413,77 @@ No AlmaLinux, logs de Apache podem estar em `/var/log/httpd/`; aplicação e ban
 
 ## 10. Checklist
 
-- [ ] Registrei versão do VirtualBox, VM de origem, rede e estado atual.
-- [ ] Confirmei backup e espaço suficiente no destino.
-- [ ] Desliguei `LAMP-SRV01` normalmente antes de clonar.
-- [ ] Escolhi conscientemente clone completo ou clone vinculado e, no último, registrei a dependência da base/snapshot.
-- [ ] Criei `LAMP-SRV02` com UUIDs e MAC novos.
-- [ ] Iniciei a clone isolada e confirmei que a distribuição é AlmaLinux 9 antes de usar comandos AlmaLinux.
-- [ ] Ajustei hostname e endereço sem duplicar origem ou DHCP.
-- [ ] Regerei `machine-id` e chaves de host SSH somente na clone e validei a diferença.
-- [ ] Verifiquei se cloud-init/provisionamento controla rede ou identidade, sem presumir sua presença.
-- [ ] Revisei DNS, firewall, `httpd`, banco, WordPress, Webmin e integrações antes da conexão compartilhada.
-- [ ] Testei inicialização, rotas, conectividade e serviços; consultei logs do host e do guest.
-- [ ] Documentei UUID, MAC, hostname, IP, tipo de clone, snapshot e backup.
-- [ ] Mantive CentOS Linux 7 isolado como sistema histórico, sem tratá-lo como suportado.
+- [x] Registrei versão do VirtualBox, VM de origem, rede e estado atual.
+- [x] Confirmei backup e espaço suficiente no destino.
+- [x] Desliguei `LAMP-SRV01` normalmente antes de clonar.
+- [x] Escolhi conscientemente clone completo ou clone vinculado e, no último, registrei a dependência da base/snapshot.
+- [x] Criei `LAMP-SRV02` com UUIDs e MAC novos.
+- [x] Iniciei a clone isolada e confirmei que a distribuição é AlmaLinux 9 antes de usar comandos AlmaLinux.
+- [x] Ajustei hostname e endereço sem duplicar origem ou DHCP.
+- [x] Regerei `machine-id` e chaves de host SSH somente na clone e validei a diferença.
+- [x] Verifiquei se cloud-init/provisionamento controla rede ou identidade, sem presumir sua presença.
+- [x] Revisei DNS, firewall, `httpd`, banco, WordPress, Webmin e integrações antes da conexão compartilhada.
+- [x] Testei inicialização, rotas, conectividade e serviços; consultei logs do host e do guest.
+- [x] Documentei UUID, MAC, hostname, IP, tipo de clone, snapshot e backup.
+- [x] Mantive CentOS Linux 7 isolado como sistema histórico, sem tratá-lo como suportado.
 
 ## 11. Referências
 
 Referências consultadas em 2026-12-04. Versões do VirtualBox e ciclos de suporte podem mudar; confirme o manual e as páginas oficiais antes de executar em produção.
 
-[1]: https://docs.oracle.com/en/virtualization/virtualbox/7.1/user/vboxmanage.html "Oracle VM VirtualBox 7.1 User Guide — VBoxManage clonevm"
-[2]: https://docs.oracle.com/en/virtualization/virtualbox/7.1/user/Introduction.html "Oracle VM VirtualBox 7.1 User Guide — Cloning a Virtual Machine and Snapshots"
-[3]: https://www.virtualbox.org/wiki/Downloads "Oracle VM VirtualBox — Downloads e versões"
-[4]: https://www.freedesktop.org/software/systemd/man/latest/machine-id.html "systemd — machine-id"
-[5]: https://wiki.almalinux.org/release-notes/ "AlmaLinux Wiki — Release Notes e ciclo de suporte"
-[6]: https://www.centos.org/centos-linux/ "CentOS Project — CentOS Linux e datas de fim de vida"
-[7]: https://docs.cloud-init.io/en/latest/reference/network-config.html "cloud-init — Network Configuration"
+- https://docs.oracle.com/en/virtualization/virtualbox/7.1/user/vboxmanage.html "Oracle VM VirtualBox 7.1 User Guide — VBoxManage clonevm"
+- https://docs.oracle.com/en/virtualization/virtualbox/7.1/user/Introduction.html "Oracle VM VirtualBox 7.1 User Guide — Cloning a Virtual Machine and Snapshots"
+- https://www.virtualbox.org/wiki/Downloads "Oracle VM VirtualBox — Downloads e versões"
+- https://www.freedesktop.org/software/systemd/man/latest/machine-id.html "systemd — machine-id"
+- https://wiki.almalinux.org/release-notes/ "AlmaLinux Wiki — Release Notes e ciclo de suporte"
+- https://www.centos.org/centos-linux/ "CentOS Project — CentOS Linux e datas de fim de vida"
+- https://docs.cloud-init.io/en/latest/reference/network-config.html "cloud-init — Network Configuration"
+
+------------------------------------------------------------------------
+
+**`Informática para Internet`**
+
+O suporte fornecido por corporações permite-nos o desenvolvimento e implementação de programas, projetos e recursos para Eduardo.Inf.Br. Através dessas parcerias é possível que empreendedores e proprietários de pequenas empresas, recebam ampla variedade de conteúdos e ferramentas por meio de sistemas e suporte. "[Eduardo.Inf.Br](https://informatizar.netlify.app/)".
+
+---
+
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
